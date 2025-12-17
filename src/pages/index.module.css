@@ -1,0 +1,127 @@
+/**
+ * CSS Module for the Homepage with Glassmorphism and Deep Violet Gradient
+ */
+
+.heroBanner {
+  padding: 6rem 0; /* Increased padding for more vertical space */
+  text-align: center;
+  position: relative;
+  overflow: hidden; /* Ensures gradient doesn't bleed out */
+  /* Deep Violet Gradient */
+  background: linear-gradient(135deg, #4b0082 0%, #8a2be2 100%);
+  color: #fff; /* White text for contrast */
+}
+
+.glassmorphismCard {
+  background: rgba(255, 255, 255, 0.15); /* Semi-transparent white background */
+  backdrop-filter: blur(10px) saturate(180%); /* Glassmorphism blur and saturation */
+  -webkit-backdrop-filter: blur(10px) saturate(180%); /* Safari support */
+  border-radius: 20px; /* Rounded corners */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* Light border */
+  padding: 3rem; /* Padding inside the card */
+  margin: 0 auto; /* Center the card */
+  max-width: 900px; /* Max width for readability */
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37); /* Subtle shadow */
+  transform: translateZ(0); /* Optimize for blur rendering */
+}
+
+.heroBanner h1 {
+  font-size: 3.8rem; /* Larger font size for main title */
+  font-weight: 800; /* Bolder */
+  margin-bottom: 0.8rem;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.3); /* More pronounced shadow for text */
+  letter-spacing: 0.05em; /* Slightly spaced letters */
+  background: linear-gradient(45deg, #e0b0ff, #b0e0ff); /* Light gradient for text */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero__subtitle {
+  font-size: 1.6rem; /* Subtitle font size */
+  max-width: 700px;
+  margin: 0 auto 2.5rem; /* Margin below subtitle */
+  opacity: 0.95; /* Slightly less opaque */
+  line-height: 1.5;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2.5rem; /* More space above button */
+}
+
+.buttons .button {
+  /* High-conversion button styling */
+  background-color: #00e676; /* Bright green, attention-grabbing */
+  color: #1a1a1a; /* Dark text for contrast */
+  border: none;
+  border-radius: 30px; /* More rounded */
+  padding: 1rem 2.5rem; /* Larger padding */
+  font-size: 1.3rem; /* Larger font */
+  font-weight: 700;
+  text-transform: uppercase; /* Uppercase text */
+  box-shadow: 0 6px 20px rgba(0, 230, 118, 0.4); /* Green shadow */
+  transition: all 0.3s ease;
+  letter-spacing: 0.03em;
+}
+
+.buttons .button:hover {
+  background-color: #00c853; /* Darker green on hover */
+  box-shadow: 0 8px 25px rgba(0, 200, 83, 0.5); /* More pronounced shadow */
+  transform: translateY(-3px) scale(1.02); /* Slight lift and scale */
+  color: #1a1a1a; /* Maintain dark text */
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 4rem 0;
+  }
+
+  .glassmorphismCard {
+    padding: 2rem;
+    margin: 0 1rem; /* Add horizontal margin on smaller screens */
+  }
+
+  .heroBanner h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.3rem;
+  }
+
+  .buttons .button {
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .heroBanner {
+    padding: 3rem 0;
+  }
+
+  .glassmorphismCard {
+    padding: 1.5rem;
+  }
+
+  .heroBanner h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+  }
+
+  .buttons {
+    margin-top: 1.5rem;
+  }
+
+  .buttons .button {
+    padding: 0.7rem 1.8rem;
+    font-size: 1rem;
+  }
+}
